@@ -1,5 +1,8 @@
-# DASSH Console — downloads
+# DASSH Code · Distribuição
 
-O site mudou para **https://claudiosirimarco.github.io/dassh/** (as páginas antigas deste endereço redirecionam sozinhas, inclusive os convites `ao-vivo.html#CÓDIGO`).
+Este repositório armazena os [pacotes do DASSH Conector](https://github.com/ClaudioSirimarco/dassh-code-download/releases).
 
-**Instaladores:** continuam aqui, nas [Releases](https://github.com/ClaudioSirimarco/dassh-console-download/releases/latest).
+- [Conhecer o DASSH Code](https://dassh.com.br/code/)
+- [Abrir o aplicativo](https://dassh.com.br/code/app/)
+- [Instalar o Conector](https://dassh.com.br/code/app/agente/)
+- [Assistir a uma sessão com o código do convite](https://dassh.com.br/code/app/ao-vivo/)
